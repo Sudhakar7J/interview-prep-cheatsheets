@@ -12,8 +12,8 @@ paywall. If you find them useful, the full question banks with model answers are
   `value == null` idiom.
 - Closures retain access to their lexical scope after the outer function returns.
   Basis of private state, debounce, throttle, memoization.
-- `this` is decided at call time: method call → receiver, plain call → `undefined`
-  (strict) / global, `new` → instance, `call/apply/bind` → explicit. Arrows
+- `this` is decided at call time: method call -> receiver, plain call -> `undefined`
+  (strict) / global, `new` -> instance, `call/apply/bind` -> explicit. Arrows
   capture `this` lexically and cannot be rebound.
 
 ## The event loop
@@ -25,7 +25,7 @@ paywall. If you find them useful, the full question banks with model answers are
 - So `Promise.resolve().then(f)` runs before `setTimeout(f, 0)`.
 - `async/await` is syntax over promises; `await` suspends the function and
   resumes as a microtask.
-- Long synchronous work blocks rendering and input — chunk it or move it to a
+- Long synchronous work blocks rendering and input - chunk it or move it to a
   Worker.
 
 ## CSS layout
@@ -34,13 +34,13 @@ paywall. If you find them useful, the full question banks with model answers are
   `width` include padding + border.
 - Flexbox = one axis; Grid = two axes. Grid for page layout, Flex for a row/column.
 - Specificity: inline > id > class/attr/pseudo-class > element. `!important`
-  beats all — treat it as a smell.
+  beats all - treat it as a smell.
 - Stacking contexts: `transform`, `opacity < 1`, `filter`, `position` + `z-index`.
 - Centre both ways: `display: grid; place-items: center`.
 
 ## DOM & events
 
-- Events bubble target → root; capture runs on the way down.
+- Events bubble target -> root; capture runs on the way down.
 - Event delegation: one listener on a parent, read `event.target`. Cuts memory
   and covers children added later.
 - `preventDefault` cancels default action; `stopPropagation` stops bubbling.
@@ -59,10 +59,10 @@ paywall. If you find them useful, the full question banks with model answers are
 
 ## Async patterns
 
-- Promise states: pending → fulfilled/rejected, once.
+- Promise states: pending -> fulfilled/rejected, once.
 - `Promise.all` fails fast; `Promise.allSettled` waits for all; `Promise.race`
   settles on the first.
-- `await` inside a loop serialises — collect promises first, then `Promise.all`.
+- `await` inside a loop serialises - collect promises first, then `Promise.all`.
 - Cancel fetch with `AbortController`.
 
 ## HTTP / browser
