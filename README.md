@@ -35,7 +35,7 @@ paywall. If you find them useful, the full question banks with model answers are
 - Flexbox = one axis; Grid = two axes. Grid for page layout, Flex for a row/column.
 - Specificity: inline > id > class/attr/pseudo-class > element. `!important`
   beats all - treat it as a smell.
-- Stacking contexts: `transform`, `opacity < 1`, `filter`, `position` + `z-index`.
+- Stacking contexts: e.g. positioned + `z-index` (not `auto`), `transform`, `opacity < 1`, `filter`, `isolation: isolate`.
 - Centre both ways: `display: grid; place-items: center`.
 
 ## DOM & events
@@ -67,8 +67,8 @@ paywall. If you find them useful, the full question banks with model answers are
 
 ## HTTP / browser
 
-- CORS is browser-enforced same-origin; not server security. Authenticate
-  server-side.
+- CORS is a browser-enforced same-origin policy, not server-side security.
+  Authenticate and authorize on the server.
 - `localStorage`: sync, string-only, small. `IndexedDB`: async, structured.
 - `Cache-Control` (max-age, no-cache) + `ETag` (conditional requests, 304).
 - Status codes: 200 OK, 201 created, 204 no content, 400 bad request, 401
